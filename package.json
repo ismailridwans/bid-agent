@@ -1,0 +1,14 @@
+{
+  "name": "battleground-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Custom PvP trading agent for BID Protocol / CreatorBid 'Beat the House'",
+  "scripts": {
+    "start": "node agent.js",
+    "analyze": "node analyze.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}
